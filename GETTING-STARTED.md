@@ -56,11 +56,13 @@ Start a new conversation and say:
 > **"Use the agent-org-builder skill to set up my agent team. My business is <one-line description>."**
 
 It will:
-1. Ask which path you're on (zero-code, low-code or developer).
-2. Interview you to write **`company-context.md`**, the single file every agent reads first.
-3. Propose a **starter roster of 3–6 agents** across the four tiers for you to approve.
-4. Run a short **design brief** for each agent, so risk, compliance, usability and understanding are covered.
-5. Write **instructions for each agent**, **routing and approval rules**, an **oversight rubric and review routine**, and a **rollout plan**.
+1. **Show you the menu**: a diagram of all 35 agents it can build across the four tiers ([see the catalogue](skills/agent-org-builder/references/agent-catalogue.md)), each with an ID such as A1, E2, W5 or O1.
+2. **Let you pick only the agents you want**, by ID, by name, or by describing your problem so it can suggest a set.
+3. **Check your selection.** It tells you about missing agents that would help you run **better** (e.g. *"you picked three workers but no oversight, so nobody checks their work"*) and ways to run **leaner** (e.g. *"merge the Content Writer and SEO Optimiser at your size"*). You accept, defer or decline each suggestion.
+4. Ask which path you're on (zero-code, low-code or developer).
+5. Interview you to write **`company-context.md`**, the single file every agent reads first.
+6. Run a short **design brief** for each chosen agent, so risk, compliance, usability and understanding are covered.
+7. Write **instructions for each agent**, **routing and approval rules**, an **oversight rubric and review routine**, and a **rollout plan**.
 
 You get an `agent-org/` folder:
 

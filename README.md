@@ -31,7 +31,7 @@ This repo ships two skills that do the setup for you:
 | Skill | What it does |
 |---|---|
 | [`agent-design-brief`](skills/agent-design-brief/SKILL.md) | Interviews you and writes a brief for one agent covering risk, compliance, usability, understanding and deployment |
-| [`agent-org-builder`](skills/agent-org-builder/SKILL.md) | Builds your whole agentic org: company context, roster, agent instructions, routing and approval rules, oversight rubric and rollout plan |
+| [`agent-org-builder`](skills/agent-org-builder/SKILL.md) | Shows a **menu of 35 agents** across the four tiers, lets you **pick only the ones you want**, flags missing agents that would help you run **better or leaner**, then builds them: company context, roster, agent instructions, routing and approval rules, oversight rubric and rollout plan |
 
 ```bash
 npx skills add GregorMaxwell/Praxagentic-build-agents-for-business

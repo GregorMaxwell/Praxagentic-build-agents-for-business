@@ -22,6 +22,22 @@ flowchart TD
 
 Star badges are live. Last reviewed: **December 2026**.
 
+## 🚀 Quick start
+
+> **New here? Follow [GETTING-STARTED.md](GETTING-STARTED.md)** to build the four-tier structure for your business in 6 steps, on a zero-code, low-code or developer path, with a worked example.
+
+This repo ships two skills that do the setup for you:
+
+| Skill | What it does |
+|---|---|
+| [`agent-design-brief`](skills/agent-design-brief/SKILL.md) | Interviews you and writes a brief for one agent covering risk, compliance, usability, understanding and deployment |
+| [`agent-org-builder`](skills/agent-org-builder/SKILL.md) | Builds your whole agentic org: company context, roster, agent instructions, routing and approval rules, oversight rubric and rollout plan |
+
+```bash
+npx skills add GregorMaxwell/Praxagentic-build-agents-for-business
+```
+Then say: *"Use the agent-org-builder skill to set up my agent team."*
+
 ## Contents
 
 0. [**Start here: write a design brief** (no code needed)](#0-start-here-write-a-design-brief)
